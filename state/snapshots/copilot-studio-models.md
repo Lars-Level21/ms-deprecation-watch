@@ -22,11 +22,27 @@ Copilot Studio models vary by intended use, release status, and region. You can 
 
 The following tables show selected models' regional availability. GA means generally available, and cross-geo indicates that data might be processed outside your region.
 
+### Release type
+
+| Release type | Description |
+
+| Experimental | Used for experimentation, and not intended for production use. Subject to preview terms and limitations on availability and quality. |
+
+| Preview | Might eventually become a generally available model, but currently not intended for production use. Subject to preview terms and limitations on availability and quality. |
+
+| Generally available (GA) | Models without a release tag are generally available. You can use these models for scaled and production use. In most cases, generally available models have no limitations on availability and quality, but some might still have some limitations, like regional availability. |
+
 ### Standard harness availability
 
 | Model | Tag/Category | Asia | Australia | Brazil | Canada | Europe (Except UK) | India | Japan | Korea | Saudi Arabia | Singapore | South Africa | United Kingdom | United States |
 
-| GPT Chat Latest | General | Default (cross-geo) | Default | Default (cross-geo) | Default (cross-geo) | Default | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default | Default |
+| GPT Chat Latest (Nov 2026)(default) | General | Default (cross-geo) | Default | Default (cross-geo) | Default (cross-geo) | Default | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default | Default |
+
+| GPT Chat Latest (Oct 2026) | General | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA | GA |
+
+| GPT-6 Luna Quick response | General | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA | GA |
+
+| GPT-6 Luna Think deeper | General | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA | GA |
 
 | GPT-4.1 | General | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA | GA |
 
@@ -52,7 +68,19 @@ The following tables show selected models' regional availability. GA means gener
 
 Important
 
-GPT Chat Latest is the supported chat model for the Copilot Studio standard harness. It keeps agents on the latest supported GPT chat model as snapshots within the current major model version are updated. Moving to a new major model version is a separate change, and you receive at least 30 days' notice.
+GPT Chat Latest is a specific GPT chat model from OpenAI. Instead of releasing separate, numbered chat models, OpenAI now keeps this one model up to date with regular improvements in quality, reasoning and response behavior.
+
+To make these updates clearer, the model picker shows the month after the model's name, for example GPT Chat Latest (Nov 2026).
+
+Tip
+
+GPT-6 Luna is available on the standard harness. It's recommended for agents that need a longer, more predictable window to move to new model versions.
+
+GPT-6 Luna comes in two options:
+
+- Quick response: optimized for lower latency responses.
+
+- Think deeper: deeper reasoning for more complex problems.
 
 Note
 
@@ -112,21 +140,37 @@ You can also add external AI models from Anthropic, xAI, or Mistral to your agen
 
 | Retiring model | Harness | Planned replacement | Retirement date | Extension available (up to 30 days) |
 
-| GPT-5.3 Chat | Standard | GPT Chat Latest | October 15, 2026 | Yes ( Continue using a retired AI model ) |
+| GPT Chat Latest (Oct 2026) | Standard | GPT Chat Latest (Nov 2026) | December 23, 2026 | No |
 
-| GPT-5.4 Reasoning | Standard | GPT Chat Latest | October 15, 2026 | Yes ( Continue using a retired AI model ) |
+| GPT-4.1 (EU/EFTA, data movement across regions turned off) | Standard | GPT Chat Latest | November 30, 2026 | Yes ( Continue using a retired AI model ) |
 
-| GPT-5.5 Chat | Standard | GPT Chat Latest | October 31, 2026 | No |
-
-| GPT-4.1 | Standard | GPT Chat Latest | November 12, 2026 | Yes ( Continue using a retired AI model ) |
-
-| GPT-4.1 Mini | Standard | GPT Chat Latest | November 12, 2026 | Yes ( Continue using a retired AI model ) |
+| GPT-5 Chat (EU/EFTA, data movement across regions turned off) | Standard | GPT Chat Latest | November 30, 2026 | Yes ( Continue using a retired AI model ) |
 
 | GPT-5 Chat | Standard | GPT Chat Latest | November 12, 2026 | Yes ( Continue using a retired AI model ) |
 
 | GPT-5 Auto | Standard | GPT Chat Latest | November 12, 2026 | Yes ( Continue using a retired AI model ) |
 
 | GPT-5 Reasoning | Standard | GPT Chat Latest | November 12, 2026 | Yes ( Continue using a retired AI model ) |
+
+| GPT-4.1 | Standard | GPT Chat Latest | November 12, 2026 | Yes ( Continue using a retired AI model ) |
+
+| GPT-4.1 Mini | Standard | GPT Chat Latest | November 12, 2026 | Yes ( Continue using a retired AI model ) |
+
+| GPT-5.5 Chat | Standard | GPT Chat Latest | October 31, 2026 | No |
+
+| GPT-5.4 Reasoning | Standard | GPT Chat Latest | October 15, 2026 | Yes ( Continue using a retired AI model ) |
+
+| GPT-5.3 Chat | Standard | GPT Chat Latest | October 15, 2026 | Yes ( Continue using a retired AI model ) |
+
+Important
+
+GPT 4.1 & GPT-5 Chat retired on November 12, 2026, with the following exceptions:
+
+- EU/EFTA environments with data movement across regions turned off: GPT 4.1 & GPT-5 Chat remains available until November 30, 2026. This exception doesn't apply to environments in the United Kingdom, where GPT 4.1 & GPT-5 Chat availability isn't affected by this specific restriction. Because of EU AI Act requirements, access can't be extended beyond this date. We recommend that you test your agents with GPT Chat Latest (Oct 2026) before November 30, 2026.
+
+- FedRAMP environments: GPT 4.1 & GPT-5 Chat remains available until further notice.
+
+To check your data movement setting, see Move data across regions for Copilots, AI agents, and generative AI features.
 
 Note
 
