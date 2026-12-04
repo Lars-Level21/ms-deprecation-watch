@@ -14,6 +14,20 @@ Releases roll out over several days. New or updated functionality might not appe
 
 The following sections list features released in the past months, with links to related information.
 
+### November 2026
+
+- Use task agents with agents powered by the Microsoft Copilot harness to delegate focused research, analysis, or review without creating a separate connected agent for each assignment.
+
+- (Preview) Define success criteria for inline agents in workflows to check whether their work meets your goals, review individual run results, and track pass rates over time.
+
+- Configure sharing controls for agents with embedded maker credentials to warn makers about unsafe credential use or block applicable sharing and publishing paths. The controls apply per environment and don't retroactively unshare existing agents.
+
+- (General availability) Connect voice agents powered by the Customer Conversation harness or the standard harness to Teams Phone Agent to handle specialized call workflows with a seamless handoff to your custom agent. Japan is now a supported region for this integration on the standard harness.
+
+- (General availability) Use memory with agents powered by the Microsoft Copilot harness to carry preferences, corrections, and context into later conversations, so users don't need to repeat themselves. General availability is rolling out, and memory might still be in preview in some regions.
+
+- (General availability) Create apps by describing your business needs in natural language, then refine them through conversation before publishing and sharing them. Your apps follow the data and sharing policies your admin sets for their environment.
+
 ### October 2026
 
 - (Preview) Build agents powered by the new Customer Conversation harness to handle customer-facing conversations over speech and chat, with specialized sub-agents that can escalate unresolved issues to a human representative, similar to a contact center. Start building from Copilot Studio or the Microsoft Contact Center Intelligence portal—both use the same authoring experience, but only the portal lets you connect the agent to a live contact center. Agents on this harness use Copilot Credits for usage-based billing.

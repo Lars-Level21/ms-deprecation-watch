@@ -140,6 +140,8 @@ You can also add external AI models from Anthropic, xAI, or Mistral to your agen
 
 | Retiring model | Harness | Planned replacement | Retirement date | Extension available (up to 30 days) |
 
+| Claude Sonnet 4.6 | Standard | GPT-6 Luna Think deeper | January 15, 2027 | Yes ( Continue using a retired AI model ) |
+
 | GPT Chat Latest (Oct 2026) | Standard | GPT Chat Latest (Nov 2026) | December 23, 2026 | No |
 
 | GPT-4.1 (EU/EFTA, data movement across regions turned off) | Standard | GPT Chat Latest | November 30, 2026 | Yes ( Continue using a retired AI model ) |
