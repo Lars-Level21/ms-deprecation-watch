@@ -40,33 +40,25 @@ pages:
     branch: main
     path: power-pages-docs/important-changes-deprecations.md
 
-  # --- Dynamics 365 CE ---
+  # --- Dynamics 365 CE (public repo MicrosoftDocs/dynamics-365-customer-engagement
+  #     was removed in Dec 2026 -> Learn snapshot) ---
   - id: d365-customer-service
     short: D365 Customer Service
     name: Deprecations in Dynamics 365 Customer Service
     url: https://learn.microsoft.com/en-us/dynamics365/customer-service/implement/deprecations-customer-service
-    source: github
-    repo: MicrosoftDocs/dynamics-365-customer-engagement
-    branch: main
-    path: ce/customer-service/implement/deprecations-customer-service.md
+    source: learn
 
   - id: d365-sales
     short: D365 Sales
     name: Removed or deprecated features in Dynamics 365 Sales
     url: https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
-    source: github
-    repo: MicrosoftDocs/dynamics-365-customer-engagement
-    branch: main
-    path: ce/sales/deprecations-sales.md
+    source: learn
 
   - id: d365-field-service
     short: D365 Field Service
     name: Feature deprecations – Dynamics 365 Field Service
     url: https://learn.microsoft.com/en-us/dynamics365/field-service/deprecations-field-service
-    source: github
-    repo: MicrosoftDocs/dynamics-365-customer-engagement
-    branch: main
-    path: ce/field-service/deprecations-field-service.md
+    source: learn
 
   # --- Copilot Studio (no public docs repo -> Learn snapshot) ---
   - id: copilot-studio-whats-new

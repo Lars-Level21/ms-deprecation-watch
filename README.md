@@ -78,9 +78,9 @@ All watched pages are defined in [`watchlist.yml`](watchlist.yml). Currently:
 | Power Platform | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) | `github` |
 | Canvas Apps | [Important upcoming changes (deprecations) in canvas apps](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/important-changes-deprecations) | `github` |
 | Power Pages | [Important upcoming changes and deprecations in Power Pages](https://learn.microsoft.com/en-us/power-pages/important-changes-deprecations) | `github` |
-| D365 Customer Service | [Deprecations in Dynamics 365 Customer Service](https://learn.microsoft.com/en-us/dynamics365/customer-service/implement/deprecations-customer-service) | `github` |
-| D365 Sales | [Removed or deprecated features in Dynamics 365 Sales](https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales) | `github` |
-| D365 Field Service | [Feature deprecations – Dynamics 365 Field Service](https://learn.microsoft.com/en-us/dynamics365/field-service/deprecations-field-service) | `github` |
+| D365 Customer Service | [Deprecations in Dynamics 365 Customer Service](https://learn.microsoft.com/en-us/dynamics365/customer-service/implement/deprecations-customer-service) | `learn` |
+| D365 Sales | [Removed or deprecated features in Dynamics 365 Sales](https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales) | `learn` |
+| D365 Field Service | [Feature deprecations – Dynamics 365 Field Service](https://learn.microsoft.com/en-us/dynamics365/field-service/deprecations-field-service) | `learn` |
 | Copilot Studio | [What's new in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new) | `learn` |
 | Copilot Studio | [Select a primary AI model](https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model) | `learn` |
 | Copilot Studio | [Continue using a retired AI model](https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-retired-model) | `learn` |
