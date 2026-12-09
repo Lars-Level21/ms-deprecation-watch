@@ -36,13 +36,13 @@ The following tables show selected models' regional availability. GA means gener
 
 | Model | Tag/Category | Asia | Australia | Brazil | Canada | Europe (Except UK) | India | Japan | Korea | Saudi Arabia | Singapore | South Africa | United Kingdom | United States |
 
-| GPT Chat Latest (Nov 2026)(default) | General | Default (cross-geo) | Default | Default (cross-geo) | Default (cross-geo) | Default | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default | Default |
+| GPT Chat Latest (Nov 2026)(default) | General | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default (cross-geo) | Default |
 
-| GPT Chat Latest (Oct 2026) | General | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA | GA |
+| GPT Chat Latest (Oct 2026) | General | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA |
 
-| GPT-6 Luna Quick response | General | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA | GA |
+| GPT-6 Luna Quick response | General | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA |
 
-| GPT-6 Luna Think deeper | General | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA | GA |
+| GPT-6 Luna Think deeper | General | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA |
 
 | GPT-4.1 | General | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA (cross-geo) | GA | GA |
 
