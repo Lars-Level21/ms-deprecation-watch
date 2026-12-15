@@ -75,9 +75,9 @@ All watched pages are defined in [`watchlist.yml`](watchlist.yml). Currently:
 
 | Product area | Page | Source |
 |---|---|---|
-| Power Platform | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) | `github` |
-| Canvas Apps | [Important upcoming changes (deprecations) in canvas apps](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/important-changes-deprecations) | `github` |
-| Power Pages | [Important upcoming changes and deprecations in Power Pages](https://learn.microsoft.com/en-us/power-pages/important-changes-deprecations) | `github` |
+| Power Platform | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) | `learn` |
+| Canvas Apps | [Important upcoming changes (deprecations) in canvas apps](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/important-changes-deprecations) | `learn` |
+| Power Pages | [Important upcoming changes and deprecations in Power Pages](https://learn.microsoft.com/en-us/power-pages/important-changes-deprecations) | `learn` |
 | D365 Customer Service | [Deprecations in Dynamics 365 Customer Service](https://learn.microsoft.com/en-us/dynamics365/customer-service/implement/deprecations-customer-service) | `learn` |
 | D365 Sales | [Removed or deprecated features in Dynamics 365 Sales](https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales) | `learn` |
 | D365 Field Service | [Feature deprecations – Dynamics 365 Field Service](https://learn.microsoft.com/en-us/dynamics365/field-service/deprecations-field-service) | `learn` |
@@ -94,10 +94,12 @@ The next scheduled run picks it up; start the workflow manually if you don't wan
 
 1. **Find the source.** Open the page on Microsoft Learn and click the edit pencil
    (*Edit*, top right). It leads to the Markdown file on GitHub, e.g.
-   `https://github.com/MicrosoftDocs/power-platform/blob/main/power-platform/important-changes-coming.md`.
+   `https://github.com/MicrosoftDocs/<repo>/blob/main/<path>.md`.
    Read it as `github.com/<repo>/blob/<branch>/<path>`.
    - If the link points to a private `…-pr` repo, drop the `-pr` suffix and use the branch
-     `main` instead of `live`.
+     `main` instead of `live` – but only if that public repo still exists
+     (`gh api repos/MicrosoftDocs/<name>`). Microsoft removed several public repos in
+     Dec 2026 (Power Platform, Power Apps, Power Pages, D365 CE).
    - If there is no edit pencil or no public repo (as for Copilot Studio), use `source: learn`.
 2. **Add an entry** under `pages:` in `watchlist.yml`:
 

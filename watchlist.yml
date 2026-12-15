@@ -5,6 +5,7 @@
 #                    (or in the HTML meta tag "original_content_git_url"; it points to the
 #                    private "-pr" repo – for the watchlist, drop the "-pr" suffix
 #                    and use branch "main" instead of "live").
+#                    Check that the public repo still exists: several were removed in Dec 2026.
 # source: learn   -> fallback for pages without a public repo: the text content of the
 #                    rendered page is stored as a snapshot and compared.
 #
@@ -12,33 +13,26 @@
 # "short" appears in the issue title and as a label.
 
 pages:
-  # --- Power Platform (also covers Power Automate, Dataverse, AI Builder, model-driven) ---
+  # --- Power Platform (also covers Power Automate, Dataverse, AI Builder, model-driven).
+  #     The public repos MicrosoftDocs/power-platform, powerapps-docs and power-pages-docs
+  #     were removed in Dec 2026 -> Learn snapshot ---
   - id: power-platform
     short: Power Platform
     name: Important changes (deprecations) coming in Power Platform
     url: https://learn.microsoft.com/en-us/power-platform/important-changes-coming
-    source: github
-    repo: MicrosoftDocs/power-platform
-    branch: main
-    path: power-platform/important-changes-coming.md
+    source: learn
 
   - id: canvas-apps
     short: Canvas Apps
     name: Important upcoming changes (deprecations) in canvas apps
     url: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/important-changes-deprecations
-    source: github
-    repo: MicrosoftDocs/powerapps-docs
-    branch: main
-    path: powerapps-docs/maker/canvas-apps/important-changes-deprecations.md
+    source: learn
 
   - id: power-pages
     short: Power Pages
     name: Important upcoming changes and deprecations in Power Pages
     url: https://learn.microsoft.com/en-us/power-pages/important-changes-deprecations
-    source: github
-    repo: MicrosoftDocs/power-pages-docs
-    branch: main
-    path: power-pages-docs/important-changes-deprecations.md
+    source: learn
 
   # --- Dynamics 365 CE (public repo MicrosoftDocs/dynamics-365-customer-engagement
   #     was removed in Dec 2026 -> Learn snapshot) ---
