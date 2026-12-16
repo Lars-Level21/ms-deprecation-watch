@@ -138,6 +138,16 @@ You can also add external AI models from Anthropic, xAI, or Mistral to your agen
 
 ## Model retirement dates and extension availability
 
+### General model lifecycle guidance
+
+| Lifecycle policy | Standard harness | Microsoft Copilot harness |
+
+| Length of time model is available in Copilot Studio | 6 months from GA | 6 months from GA |
+
+| Length of official notice before retirement | 60 days | 60 days |
+
+### Specific model retirement dates
+
 | Retiring model | Harness | Planned replacement | Retirement date | Extension available (up to 30 days) |
 
 | Claude Sonnet 4.6 | Standard | GPT-6 Luna Think deeper | January 15, 2027 | Yes ( Continue using a retired AI model ) |

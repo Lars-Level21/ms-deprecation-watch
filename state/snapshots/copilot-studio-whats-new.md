@@ -16,6 +16,8 @@ The following sections list features released in the past months, with links to 
 
 ### November 2026
 
+- (General availability) Build agents powered by the Customer Conversation harness to answer customer questions and resolve issues over speech and chat. Use the Microsoft Contact Center Intelligence portal to connect your agents to a live contact center.
+
 - Use task agents with agents powered by the Microsoft Copilot harness to delegate focused research, analysis, or review without creating a separate connected agent for each assignment.
 
 - (Preview) Define success criteria for inline agents in workflows to check whether their work meets your goals, review individual run results, and track pass rates over time.
