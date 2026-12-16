@@ -1,0 +1,215 @@
+# Important upcoming changes and deprecations in Power Pages
+
+The announcements for changes and deprecations described in this article apply to Power Pages. Makers, developers, and IT pros can use this information to prepare for future releases.
+
+Important
+
+Deprecated means that Microsoft plans to remove the feature or capability in a future major release. The feature or capability continues to work and is fully supported until it's officially removed. This deprecation notification can span a few months or years. After removal, the feature or capability no longer works. This notice is to allow you sufficient time to plan and update your code before the feature or capability is removed.
+
+## AI form fill assistance on forms
+
+Effective November 2026, AI form fill assistance on forms (preview) is deprecated and will be removed in a future release. This preview feature helps site users fill form fields by extracting information from uploaded documents and images. It also provides Draft assistance to help users rewrite text in multiline text fields.
+
+### What this change means for you
+
+The feature continues to work until it's removed. After removal, users can no longer use AI form fill assistance to populate form fields from attachments or use Draft assistance to rewrite text.
+
+Users can continue to enter information manually and submit forms. Standard form functionality, including attachments configured independently of AI form fill assistance, isn't affected. If your site uses this feature, update any instructions or user guidance that refer to AI form fill assistance or Draft assistance before the feature is removed.
+
+## Add AI-generated code using Copilot
+
+Add AI-generated code using Copilot is deprecated and will be removed in a future release. This preview feature provides Power Pages-specific code generation and the Explain feature through Copilot chat in the Power Platform Tools extension for Visual Studio Code and Visual Studio Code for the Web.
+
+### What this change means for you
+
+The feature continues to work until it's removed. After removal, the Power Pages Copilot chat experience for generating and explaining site code is no longer available. To get AI coding assistance while you customize your site's HTML, JavaScript, CSS, and Liquid code, use the Power Pages plugin for GitHub Copilot CLI.
+
+## Use @powerpages within GitHub Copilot chat for Visual Studio Code
+
+Use @powerpages within GitHub Copilot chat for Visual Studio Code is deprecated and will be removed in a future release. This preview feature provides Power Pages specific code generation and explanation through GitHub Copilot chat in the Power Platform Tools extension for Visual Studio Code.
+
+### What this change means for you
+
+The feature continues to work until it's removed. After removal, you can no longer use the @powerpages within GitHub Copilot chat for Visual Studio Code.
+
+## Copresence in Visual Studio Code for the Web
+
+Copresence in Visual Studio Code for the Web is deprecated and will be removed in a future release. When you edit code in Visual Studio Code for the Web, this feature shows who else is active on the same site and which files they're editing.
+
+### What this change means for you
+
+The feature continues to work until it's removed. After removal, Visual Studio Code for the Web no longer shows other active users or lets you contact them from the editor. Copresence in Power Pages design studio isn't affected by this change.
+
+## Wildcard value (*) in Web API field configuration
+
+Support for the wildcard value (*) in the Webapi/<table-name>/fields site setting is deprecated. The wildcard value exposes all columns in a Dataverse table through the Power Pages Web API.
+
+Note
+
+- August 2026: Newly created websites can no longer use the wildcard value (*) in the Webapi/<table-name>/fields site setting.
+
+- September 14, 2026: Support for the wildcard value (*) is removed for all websites. Existing websites must use an explicit list of allowed columns.
+
+### What this change means for you
+
+If your website uses the wildcard value (*) in the Webapi/<table-name>/fields site setting, update the setting to specify the columns that should be accessible through the Power Pages Web API before September 14, 2026. For more details, see Overview of the Power Pages portals Web API.
+
+Don't wait until support is removed to make this change. Update your site settings as soon as possible to avoid potential disruptions and to ensure only intended columns are exposed through the Web API.
+
+### Why is this change necessary?
+
+Using the wildcard value can unintentionally expose additional columns through the Power Pages Web API. Requiring an explicit list of columns helps improve security and maintainability by ensuring that only intended data is accessible through the Web API.
+
+For information about issues related to wildcard values in web API field configuration, go to Web API requests fail after wildcard column configuration is deprecated.
+
+## Enhanced link creation in design studio
+
+In July 2024, we're introducing improvements to the way text, image, and button links are created in Power Pages design studio. The Link to a URL field accepts any type of link, including mailto and tel links. Additionally, there will be a new option to choose whether the link opens in a new window or the current one.
+
+We'll also change the way button components are created. Previously, buttons were represented using the <button> HTML tag with URLs handled by the onclick attribute:
+
+<button onclick="window.location.href='/page/subpage-1/'" type="button" value="subpage-1" class="button1">Add a call to action here</button>
+
+With the upcoming improvements, all new button components are created using the <a> anchor tag, with the href attribute responsible for URL navigation. Any <a> tag with the btn class are recognized as a button component in design studio:
+
+<a href="/page/subpage-1/" class="btn button1">Add a call to action here</a>
+
+This change only applies to new buttons. Buttons that were previously created aren't impacted and continue to work in design studio. However, you might need to adjust any custom CSS or JavaScript that uses the <button> tag for selection.
+
+## Power Apps portals Studio to be retired
+
+Effective February 26, 2024, Power Apps portals Studio will be retired. All sites open in Power Pages design studio.
+
+### What is Power Apps portals Studio?
+
+Power Apps portals Studio is the legacy experience of Power Pages design studio.
+
+### Will I lose access to all portals and websites I created in Power Apps portals Studio?
+
+No. You can continue to access and edit all of the sites you created through Power Apps portals Studio, you'll just access them from Power Pages. More information: Manage sites
+
+## Site creation from Power Apps
+
+Starting September 2023, blank app portal creation from Power Apps will be redirected to Power Pages.
+
+### Why can't I create a portal from Power Apps?
+
+As part of providing a streamlined and improved experience for makers to create a website, all the site creation experience is now provided through Power Pages. You can create secure, enterprise-grade, low-code business websites with Power Pages. More information: Create a site with Power Pages
+
+### Why don't I see Dynamics 365 portal templates in Power Apps?
+
+You can create websites using the Dynamics 365 templates from Power Pages. More information: Dynamics 365 templates
+
+### Why don't I see Dynamics 365 portal templates in Power Pages?
+
+If you're using Power Pages for the first time, you won't see Dynamics 365 portals in your first site creation. You'll see them in subsequent sites created, if the environment has any of the Dynamics 365 applications installed in it.
+
+### Why don't I see my Portals created in Power Apps under the Apps list in Portals Studio?
+
+Starting October 2023, portals created in Power Apps portals will show in Power Pages, More information: Manage sites created in Power Apps
+
+## Power Apps portals admin center
+
+The Power Apps portals admin center is deprecated and no longer available as of June 2023. Use the new Power Pages admin hub in the Power Platform admin center.
+
+## Controlling site visibility changes in Power Pages
+
+Starting October 2022 with website version 9.4.9.xx, any new site created in Power Pages or Power Apps portals will be private by default. Only makers or people in the organization granted permission by makers will have website access, making Power Pages sites secure. This feature provides another layer of security using Microsoft Entra authentication to prevent accidental leaks of partially developed website data and design. When a website is ready to go-live, the site visibility can be changed to public making it accessible to everyone over the internet anonymously or secured with identity providers.
+
+At launch, users with the system administrator role along with service admins will by default have privilege to change site visibility status (private to public or vice versa).
+
+Note
+
+After October 1, 2023 system administrators won't be able to change site visibility when the tenant-level setting is null. To prevent this, set the value for the tenant level setting to either TRUE or FALSE. More information: Change tenant-level setting
+
+## OAuth 2.0 implicit grant flow within your portal
+
+The authorize endpoint, token endpoint using GET request, and using the default certificate for OAuth 2.0 implicit grant flow is deprecated. No action is needed for newly created portals or for existing portals that don't use this feature. If you're already using this feature, you need to use the token endpoint POST request to get a secure access token to authorize the external APIs.
+
+Note
+
+- All existing customers who are using this deprecated feature need to migrate to the supported method by October 2022.
+
+- For more information on using a custom certificate, go to Using a custom certificate.
+
+- For sample code on using POST calls on the Token endpoint, go to Token endpoint sample.
+
+## List OData feed
+
+Starting June 2022, using OData feeds to interact with data via RESTful web services will be deprecated. We recommend that you migrate to the Power Pages Web API.
+
+Note
+
+- Starting October 2022, newly provisioned websites won't able to use list OData features.
+
+- The OData feeds list feature will be removed by June 2026.
+
+## Portal content editor
+
+Starting June 2022, the portal content editor tool to design your website is deprecated. We recommend using Power Apps portals Studio to edit the portal.
+
+Note
+
+This feature will be removed by June 2026.
+
+## Portals search using Lucene.NET search
+
+Starting with website version 9.4.4.xx, portal search uses Dataverse search as a default search provider for all new portals. Lucene.NET search is deprecated; however, existing portals that use Lucene.NET search won't be affected. We recommend that users migrate to Dataverse search. Enable Dataverse search for existing portal by setting the Search/EnableDataverseSearch site setting to true.
+
+Note
+
+All existing customers who use Lucene.NET search must migrate to Dataverse search by October 1, 2024.
+
+## Content Delivery Network for US Government
+
+Starting January 2022, Power Apps portals for US Government begins using Azure Content Delivery Network for default JavaScript and CSS files. Depending on the US Government deployment, configure the allow list for the following Content Delivery Network URLs as follows.
+
+| Power Pages version | Content Delivery Network URL |
+
+| Government Community Cloud (GCC) | https://gov.content.powerapps.us |
+
+| GCC High | https://high.content.powerapps.us |
+
+| Power Apps Department of Defense | https://content.appsplatform.us |
+
+## Table permission changes for forms and lists on new websites
+
+Starting June 2026, websites will have table permissions enforced for all forms and lists, regardless of the Enable Table Permissions setting.
+
+Starting with release 9.3.7.x, newly created websites will have table permissions enforced for all forms and lists, irrespective of the Enable Table Permissions setting.
+
+Also, with the same release, lists on all websites (new or existing) that have list OData feeds enabled will require that the appropriate table permissions be set up for the feed on these lists to work.
+
+Note
+
+The changes described above also apply to websites converted from trial to production.
+
+To configure anonymous access explicitly, use proper table permissions and web role set up instead.
+
+## SameSite mode changes
+
+Starting with Power Pages version 9.3.6.x, makers can mark SameSite mode as Strict for all portal cookies where applicable.
+
+With this change, we're adding a new website setting to control the SameSite mode for all cookies, configurable to the level of specific cookies.
+
+| Site setting name | Scope | Possible value |
+
+| HTTP/SameSite/Default | Global, for all cookies. | None Lax Strict |
+
+| HTTP/SameSite/{CookieName} | Specific cookie. | None Lax Strict |
+
+The default value for all existing and newly provisioned websites is Lax.
+
+To learn how to configure site settings for websites, go to Configure site settings for portals.
+
+## Tracking for webpage, and web file
+
+Starting with portals version 9.3.4.x, the following functionality has been retired:
+
+- Webpage tracking
+
+- Web file tracking
+
+### See also
+
+Important changes (deprecations) coming in Power Apps, Power Automate, and customer engagement apps
