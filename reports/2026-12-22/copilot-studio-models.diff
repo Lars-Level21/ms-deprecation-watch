@@ -1,0 +1,14 @@
+--- previous
++++ current
+@@ -146,6 +146,10 @@
+ 
+ | Length of official notice before retirement | 60 days | 60 days |
+ 
++Note
++
++We aim to keep each model available in Copilot Studio for six months after it becomes generally available. In some cases, a model might need to retire sooner, for example, when the model provider retires it or for security, compliance, legal, or capacity reasons. If that happens, we'll let you know as early as we can and point you to a replacement model.
++
+ ### Specific model retirement dates
+ 
+ | Retiring model | Harness | Planned replacement | Retirement date | Extension available (up to 30 days) |
+
